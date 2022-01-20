@@ -2,16 +2,15 @@ In this example we are showing how you can interact with the widget via a script
 
 We have a mxgraphWidget in our page named `mxDiagramWidget`. A model is preloaded.
 
-There’s a thing that just serves some XML and a mashup using the CodeHost widget from BogdanM.
+There’s a thing that just serves some XML and a mashup using the CodeHost widget from [@BogdanMihaiciuc](https://github.com/BogdanMihaiciuc).
 The script shows some graph configuration (what cells are locked based on criterias) as well as dynamic movements of the cells.
 You can download the example from [here](https://ptccloud-my.sharepoint.com/:u:/g/personal/placatus_ptc_com/EdsCLGQpIq5FimCJE2xPaNUBYvxfw1pLxrCQUC94GsuJFA?e=btN3WW)
 You may need the following extension:
-•	BMCoreUI (http://roicentersvn/BogdanMihaiciuc/BMCoreUI/releases)
-•	BMCodeHost (http://roicentersvn/BogdanMihaiciuc/BMCodeHost/releases)
-•	Optional MonacoEditor (better CodeHost experience http://roicentersvn/placatus/MonacoScriptEditorWidget/releases ) 
+* BMCodeHost from https://github.com/ptc-iot-sharing/BMCoreUIWidgets
+* Enable MonacoEditor https://github.com/ptc-iot-sharing/MonacoEditorTWX
 
 
-```
+```javascript
 // exectutes when the mashup finishes loading
 // we save a reference to the current graph
 let currentGraph;
