@@ -7,7 +7,7 @@ Another such example is a resource allocation mashup, showing project allocated 
 You can download the related entities from [here](https://ptccloud-my.sharepoint.com/:u:/g/personal/placatus_ptc_com/EYgPFSOaHotOvpvQIuGbJFMB7RaYgDjIB5rDTnBymF8P6g?e=84M8B5).
 
 The generation service looks like this: 
-```
+```javascript
 function map(x, in_min, in_max, out_min, out_max)
 {
     return (x - in_min) * (out_max - out_min) / (in_max - in_min) + out_min;
